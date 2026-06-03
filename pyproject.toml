@@ -1,0 +1,18 @@
+[project]
+name = "attended-robot"
+version = "0.0.1"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = [
+    "flake8>=7.3.0",
+    "pylint>=4.0.5",
+]
+
+[tool.pylint]
+disable = [
+  "line-too-long",
+  "too-many-locals",
+  "too-few-public-methods",
+]
